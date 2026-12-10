@@ -72,7 +72,7 @@ Fixture is an AI-native CRM built for startups, backed by Y Combinator (Winter 2
 
 Everything profiled for Fixture is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fixture/](https://apis.io/providers/fixture/)** — or go straight to one of the APIs or properties below.
 
-### APIs (11)
+### APIs (15)
 
 - [Fixture Accounts API](https://apis.io/apis/fixture/fixture-accounts-api/) — Create, read, update, and delete company records.
 - [Fixture Activities API](https://apis.io/apis/fixture/fixture-activities-api/) — List and ingest CRM Activity records.
@@ -85,16 +85,69 @@ Everything profiled for Fixture is published on APIs.io rather than in this repo
 - [Fixture Task Statuses API](https://apis.io/apis/fixture/fixture-task-statuses-api/) — List Task status definitions available to the current organization.
 - [Fixture Tasks API](https://apis.io/apis/fixture/fixture-tasks-api/) — Create, read, update, and delete Tasks.
 - [Fixture Users API](https://apis.io/apis/fixture/fixture-users-api/) — The Users API from Fixture — 1 operation(s) for users.
+- [Fixture Custom Fields API](https://apis.io/apis/fixture/fixture-custom-fields-api/) — The Custom Fields API from Fixture — 8 operation(s) for custom fields.
+- [Fixture Lead Lists API](https://apis.io/apis/fixture/fixture-lead-lists-api/) — The Lead Lists API from Fixture — 3 operation(s) for lead lists.
+- [Fixture Reporting API](https://apis.io/apis/fixture/fixture-reporting-api/) — Describe and synchronously query authorized Semantic Query datasets.
+- [Fixture Event Subscriptions API](https://apis.io/apis/fixture/fixture-event-subscriptions-api/) — The Event Subscriptions API from Fixture, for event subscriptions.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Fixture Webhooks](https://apis.io/asyncapis/fixture/fixture-webhooks/)
 
 #### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
 
 - [Fixture MCP](https://apis.io/servers/fixture/fixture-mcp/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Fixture Agentic Access](https://apis.io/agentic-access/fixture/fixture-agentic-access/)
+
+#### JSON Schema (53)
+
+The data models the API reads and writes.
+
+- [BulkCreatePayload](https://apis.io/schemas/fixture/fixture-bulk-create-payload/)
+- [CreateAccountRequest](https://apis.io/schemas/fixture/fixture-create-account-request/)
+- [CreateContactRequest](https://apis.io/schemas/fixture/fixture-create-contact-request/)
+- [CreateCustomFieldRequest](https://apis.io/schemas/fixture/fixture-create-custom-field-request/)
+- [CustomFieldConversionPreviewResponse](https://apis.io/schemas/fixture/fixture-custom-field-conversion-preview-response/)
+- [CustomFieldListPayload](https://apis.io/schemas/fixture/fixture-custom-field-list-payload/)
+- [ExternalReportingCatalogPayload](https://apis.io/schemas/fixture/fixture-external-reporting-catalog-payload/)
+- [ExternalReportingQueryRequest](https://apis.io/schemas/fixture/fixture-external-reporting-query-request/)
+- [ExternalReportingResultPayload](https://apis.io/schemas/fixture/fixture-external-reporting-result-payload/)
+- [SaveCustomFieldConversionMappingRequest](https://apis.io/schemas/fixture/fixture-save-custom-field-conversion-mapping-request/)
+- [SaveCustomFieldLayoutRequest](https://apis.io/schemas/fixture/fixture-save-custom-field-layout-request/)
+- [UpdateAccountRequest](https://apis.io/schemas/fixture/fixture-update-account-request/)
+- [UpdateContactRequest](https://apis.io/schemas/fixture/fixture-update-contact-request/)
+- [UpdateCustomFieldRequest](https://apis.io/schemas/fixture/fixture-update-custom-field-request/)
+- [UpdateDealContactsRequest](https://apis.io/schemas/fixture/fixture-update-deal-contacts-request/)
+- [UpdateNoteRequest](https://apis.io/schemas/fixture/fixture-update-note-request/)
+- [V1AccountDeletePayload](https://apis.io/schemas/fixture/fixture-v1-account-delete-payload/)
+- [V1AccountDetailResponsePayload](https://apis.io/schemas/fixture/fixture-v1-account-detail-response-payload/)
+- [V1AccountListPayload](https://apis.io/schemas/fixture/fixture-v1-account-list-payload/)
+- [V1ActivityDetailResponsePayload](https://apis.io/schemas/fixture/fixture-v1-activity-detail-response-payload/)
+- [V1ActivityListPayload](https://apis.io/schemas/fixture/fixture-v1-activity-list-payload/)
+- [V1ContactDeletePayload](https://apis.io/schemas/fixture/fixture-v1-contact-delete-payload/)
+- [V1ContactDetailResponsePayload](https://apis.io/schemas/fixture/fixture-v1-contact-detail-response-payload/)
+- [V1ContactListPayload](https://apis.io/schemas/fixture/fixture-v1-contact-list-payload/)
+- [V1ConvertLeadRequest](https://apis.io/schemas/fixture/fixture-v1-convert-lead-request/)
+- …and 28 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Fixture Context](https://apis.io/jsonld/fixture/fixture-context/)
 
 #### Collections (11)
 
@@ -118,6 +171,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Fixture V1 Overlay](https://apis.io/overlays/fixture/fixture-v1-overlay/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Fixture API Rules](https://apis.io/rules/fixture/fixture-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -131,6 +190,12 @@ The permissions the API asks for.
 
 - [Fixture Scopes](https://apis.io/scopes/fixture/fixture-scopes/)
 
+#### Rate limits (1)
+
+Published request limits.
+
+- [Fixture Rate Limits](https://apis.io/rate-limits/fixture/fixture-rate-limits/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
@@ -140,30 +205,31 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://fixture.app/docs/getting-started/quickstart)
 - [API reference](https://fixture.app/docs/api-reference/overview)
 - [Sign up](https://fixture.app/beta)
+- [Changelog](https://www.fixture.ai/whats-new)
 - [Terms of service](https://fixture.app/terms)
 - [Privacy policy](https://fixture.app/privacy)
 - [Status](https://status.fixture.app)
 
 ## API Evangelist rating
 
-**Kin Score 46.3** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 52.9** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 56.3 |
-| Contract governance | 4.5 |
-| Operational transparency | 7.9 |
+| Contract quality | 70.5 |
+| Contract governance | 18.2 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 58.9 |
-| Access clarity | 34.2 |
+| Access clarity | 42.6 |
 
-**Agent readiness 58.3** — agent-native
+**Agent readiness 58.8** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | — |
-| Reversibility Documented | — |
+| Reversibility Documented | documented (partial credit) |
 | MCP Server | verified |
 | Auth Clarity | served (partial credit) |
 | Idempotency | documented (partial credit) |
@@ -182,8 +248,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 31.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 26.4** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/fixture/](https://apis.io/providers/fixture/).
 
