@@ -72,8 +72,9 @@ Fixture is an AI-native CRM built for startups, backed by Y Combinator (Winter 2
 
 Everything profiled for Fixture is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fixture/](https://apis.io/providers/fixture/)** — or go straight to one of the APIs or properties below.
 
-### APIs (15)
+### APIs (16)
 
+- [Fixture API](https://apis.io/apis/fixture/fixture-api/) — Fixture's public v1 CRM API for Accounts, Contacts, Deals, Leads, Activities, Pipelines, Notes, and Tasks.
 - [Fixture Accounts API](https://apis.io/apis/fixture/fixture-accounts-api/) — Create, read, update, and delete company records.
 - [Fixture Activities API](https://apis.io/apis/fixture/fixture-activities-api/) — List and ingest CRM Activity records.
 - [Fixture Contacts API](https://apis.io/apis/fixture/fixture-contacts-api/) — Create, read, update, and delete person records.
@@ -112,7 +113,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Fixture Agentic Access](https://apis.io/agentic-access/fixture/fixture-agentic-access/)
 
-#### JSON Schema (53)
+#### JSON Schema (59)
 
 The data models the API reads and writes.
 
@@ -141,7 +142,7 @@ The data models the API reads and writes.
 - [V1ContactDetailResponsePayload](https://apis.io/schemas/fixture/fixture-v1-contact-detail-response-payload/)
 - [V1ContactListPayload](https://apis.io/schemas/fixture/fixture-v1-contact-list-payload/)
 - [V1ConvertLeadRequest](https://apis.io/schemas/fixture/fixture-v1-convert-lead-request/)
-- …and 28 more published on APIs.io
+- …and 34 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -200,7 +201,7 @@ Published request limits.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://fixture.app)
+- [Website](https://www.fixture.ai)
 - [Documentation](https://fixture.app/docs)
 - [Getting started](https://fixture.app/docs/getting-started/quickstart)
 - [API reference](https://fixture.app/docs/api-reference/overview)
@@ -212,32 +213,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 52.9** — developing · rubric 0.30.0 · scored 2026-12-05
+**Kin Score 64.1** — strong · rubric 0.35.0 · scored 2026-12-12
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 70.5 |
-| Contract governance | 18.2 |
-| Operational transparency | 11.9 |
-| Developer ergonomics | 58.9 |
+| Contract quality | 87.8 |
+| Contract governance | 22.0 |
+| Operational transparency | 59.5 |
+| Developer ergonomics | 66.9 |
 | Access clarity | 42.6 |
 
-**Agent readiness 58.8** — agent-native
+**Agent readiness 67.3** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | — |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | documented (partial credit) |
 | MCP Server | verified |
 | Auth Clarity | served (partial credit) |
-| Idempotency | documented (partial credit) |
+| Idempotency | verified |
 | Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | — |
-| Agent Skills | derived (partial credit) |
+| Event Surface Described | verified |
+| Agent Skills | documented (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
@@ -253,8 +254,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | three_quarters (partial credit) |
 
-**Regulatory alignment 26.4** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/fixture/](https://apis.io/providers/fixture/).
 
